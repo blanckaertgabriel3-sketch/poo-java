@@ -24,5 +24,18 @@ public class App {
         //part5
         Car carA = new Car("honda", "010.0120.3203", "red", "ubundu");
         System.out.println(carA.info());
+        //part6
+        System.out.println("Part6\n");
+        Voiture voiture = new Voiture("honda", "010.0120.3203", "red", "ubundu", 4, 5);
+        System.out.println(voiture.info());
+        System.out.println(voiture.allMethods());
+
+        Bike bike = new Bike("yamaho", "10-abl-7x", "blue", "toto", 2, 0);
+        System.out.println(bike.info());
+        System.out.println(bike.allMethods());
+        Truck truck = new Truck("yamaho", "00-ccc-00", "black", "toto", 8, 3);
+        System.out.println(truck.info());
+        System.out.println(truck.allMethods());
+
     }
 }
